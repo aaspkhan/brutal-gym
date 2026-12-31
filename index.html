@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brutal Fitness Unisex | Gym in Cuddalore</title>
+<meta name="description" content="Unisex gym on Babu Rao Street, Cuddalore. Aerofit machines, separate ladies batch, personal training, diet plans and contest prep. Free calorie, workout and body-fat tools. Join on WhatsApp.">
+<meta name="theme-color" content="#05070a">
+<meta name="format-detection" content="telephone=no">
+<!--head-->
+<link rel="icon" href="/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/fonts/saira.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+html{background:#05070a}
+#intro{position:fixed;inset:0;z-index:90;background:#05070a;overflow:hidden;transition:opacity .22s;--s:min(95vw,90vh);--z:1.8}
+@media (orientation:portrait){#intro{--z:2.35}}
+#intro img{position:absolute;left:50%;top:calc(50% + var(--s)*.0128*var(--z));width:calc(var(--s)*.2281*var(--z));height:auto;transform:translate(-50%,-50%);mix-blend-mode:screen;opacity:0;animation:eyes 1.6s .25s ease-in-out infinite alternate}
+#intro i{position:absolute;left:0;bottom:0;height:3px;width:100%;background:#0a7cff;transform-origin:left;transform:scaleX(0);animation:load 7s .25s cubic-bezier(.1,.7,.2,1) forwards}
+#intro.shut img{animation:none;opacity:1;transform:translate(-50%,-50%) scaleY(.03);transition:transform .13s ease-in}
+#intro.shut i{opacity:0}
+#intro.gone{opacity:0;pointer-events:none}
+@keyframes eyes{to{opacity:1}}
+@keyframes load{to{transform:scaleX(.96)}}
+html.intro{overflow:hidden}
+</style>
+<script>
+(function(d){
+  d.classList.add('js');
+  var m='full';
+  try{
+    if(sessionStorage.getItem('bf.seen'))m='short';
+    if(+sessionStorage.getItem('bf.y')>300)m='none';
+    sessionStorage.removeItem('bf.y');
+  }catch(e){}
+  if(location.hash.length>1||matchMedia('(prefers-reduced-motion:reduce)').matches)m='none';
+  d.dataset.intro=m;
+  if(m==='none')d.classList.add('ui');else d.classList.add('intro');
+  addEventListener('pagehide',function(){try{sessionStorage.setItem('bf.y',scrollY)}catch(e){}});
+  // never trap the visitor behind the cover if something fails to load
+  setTimeout(function(){var c=document.getElementById('intro');if(c){c.remove();d.classList.remove('intro');d.classList.add('ui','late')}},9000);
+})(document.documentElement)
+</script>
+<noscript><style>#intro{display:none}</style></noscript>
+</head>
+<body>
+<div id="intro" aria-hidden="true"><img src="data:image/webp;base64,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" width="286" height="92" alt=""><i></i></div>
+<div id="root"><!--app--></div>
+<script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
